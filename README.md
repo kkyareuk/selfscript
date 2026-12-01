@@ -2,6 +2,8 @@
 
 나만의 생활 법전: 상황에 맞는 규칙, 단계별 문장 편집, 일정과 재무 계획을 관리하는 정적 웹앱.
 
+[앱 열기](https://kkyareuk.github.io/selfscript/) · [GitHub 저장소](https://github.com/kkyareuk/selfscript)
+
 ## 실행과 배포
 
 `python -m http.server 4180 --directory docs`

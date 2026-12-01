@@ -15,6 +15,15 @@
 - [x] 입금 / 출금 선택 애니메이션 및 감소된 동작 환경 지원
 - [x] 금액 구분 쉼표와 한글 만/억 단위 표시
 - [x] 기존 백업 형식 호환과 주소 이전 안내
+- [x] GitHub 저장소 `kkyareuk/selfscript` 생성 및 main 반영
+- [x] GitHub Pages main /docs 배포 설정, HTTPS 및 로그인 없는 공개 접근
+- [x] 규칙 편집/저장 유지, 일정/위시/입출금 등록 브라우저 검증
+- [x] 390px 모바일 뷰포트 가로 넘침 및 하단 메뉴 확인
+- [x] 금액/그래프/날짜/백업 관련 테스트 5개 통과
+
+앱: https://kkyareuk.github.io/selfscript/
+
+저장소: https://github.com/kkyareuk/selfscript
 
 ### 남은 기능
 
